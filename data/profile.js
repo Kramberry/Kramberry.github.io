@@ -47,7 +47,7 @@ window.PORTFOLIO = {
       name: "Fancy Hitsplats",
       repo: "fancy-hitsplats",
       private: false,
-      status: "in-progress",
+      status: "complete",
       kind: "A RuneLite plugin, written in Java",
       summary: "Damage numbers in the style of MapleStory or World of Warcraft, drawn on top of the game's own hitsplats.",
       images: [
@@ -59,9 +59,7 @@ window.PORTFOLIO = {
         "Line the numbers up with the game's own hitsplat slots and heights",
         "Offer two styles, MapleStory and World of Warcraft, with pop-in and crit effects",
         "Add an optional image burst that loads pictures in the background so the game never stalls",
-      ],
-      todo: [
-        "Get it approved on the RuneLite Plugin Hub",
+        "Get it approved on the RuneLite Plugin Hub, where any player can install it",
       ],
       stack: ["Java", "RuneLite API", "Java 2D"],
       note: "Every hit deserves a little celebration.",
@@ -87,7 +85,7 @@ window.PORTFOLIO = {
         "Package it as a Windows executable so there's nothing to install",
         "Calculate hours automatically and handle PTO and multi-role shifts",
         "Remember last week's schedule between sessions",
-        "Plan several weeks at once in tabs and copy the previous week in one click",
+        "Plan several weeks at once in tabs, and copy shifts from the previous week or any saved one",
         "Redesign it as a planning board with colour-coded roles, in plain CSS with no framework",
         "Take unpaid breaks out of hours, with one rule shared by the screen, print, Excel and PDF",
         "Let each shop choose its work days, weekends included, without losing hidden shifts",
