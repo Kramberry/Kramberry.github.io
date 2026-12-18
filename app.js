@@ -46,11 +46,8 @@
 
     const facts = [];
     if (s) facts.push(`${s.commits} commit${s.commits === 1 ? "" : "s"}, last updated ${monthYear(s.pushedAt)}.`);
-    facts.push(
-      p.private
-        ? "The source is in a private repository. I'm happy to walk through it on a call."
-        : `<a href="${esc(P.github.replace(/\/$/, ""))}/${esc(p.repo)}" target="_blank" rel="noopener">Read the source on GitHub</a>.`
-    );
+    if (p.private) facts.push("The source is in a private repository. I'm happy to walk through it on a call.");
+    else if (p.repo) facts.push(`<a href="${esc(P.github.replace(/\/$/, ""))}/${esc(p.repo)}" target="_blank" rel="noopener">Read the source on GitHub</a>.`);
 
     // Screenshots open full size in a new tab; width/height stop the page jumping while they load.
     const shots = (p.images || [])

@@ -96,6 +96,25 @@ window.PORTFOLIO = {
     },
     {
       show: true,
+      name: "Waypoint+",
+      repo: "", // repo name kept in private/repos.json
+      private: true,
+      status: "complete",
+      kind: "A World of Warcraft addon, written in Lua",
+      summary: "Gear, recipe and dungeon tools for WoW: Forever that answer the questions I'd otherwise alt-tab to look up. It extends an existing leveling addon and is shared with a few friends.",
+      done: [
+        "Score gear across the whole character: set bonuses, hit caps, procs, weapon speed and enchants",
+        "Build a searchable recipe book that shows where each recipe comes from and filters by skill",
+        "Show every dungeon's quest chains, with a small notice when one becomes available",
+        "Check which quest items in your bags are safe to delete, with the reason for each",
+        "Add a dungeon map with a position arrow, and a loot journal that fills in as you play",
+        "Write test scripts for the gear scoring and dungeon quest logic",
+      ],
+      stack: ["Lua", "WoW addon API", "Python", "JavaScript"],
+      note: "Fewer browser tabs, more questing.",
+    },
+    {
+      show: true,
       name: "GE Flipper",
       repo: "ge-tracker",
       private: true,
@@ -124,6 +143,24 @@ window.PORTFOLIO = {
       ],
       stack: ["Java", "Spotify Web API", "OAuth 2.0"],
       note: "Alt-tabbing mid-raid is how you die.",
+    },
+    {
+      show: true,
+      name: "Mail Totals Tracker",
+      repo: "", // no source link on purpose; mapped in private/repos.json
+      private: false,
+      status: "complete",
+      kind: "A shared spreadsheet, built in Excel",
+      summary: "A one-sheet tracker that adds up a print shop's outgoing letters and flats by category. It replaces a paper notepad.",
+      done: [
+        "Total every category, and the whole day, as numbers are typed in",
+        "Reject anything that isn't a number, zero or higher",
+        "Leave blank rows so staff can name their own categories",
+        "Keep it free of macros so it works in Excel on the web and in Teams",
+        "Write setup notes for putting it in a shared Teams channel",
+      ],
+      stack: ["Excel", "Microsoft Teams"],
+      note: "Sometimes the right tool is one good spreadsheet.",
     },
     {
       show: true,
